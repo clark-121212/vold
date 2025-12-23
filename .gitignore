@@ -1,0 +1,3 @@
+git remote add origin https://github.com/clark-121212/vold.git
+git branch -M main
+git push -u origin main
